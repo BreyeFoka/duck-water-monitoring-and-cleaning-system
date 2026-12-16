@@ -108,7 +108,7 @@ Wiring, pin assignments and power: [`Docs/WIRING_GUIDE.md`](Docs/WIRING_GUIDE.md
 ---
 
 ## 🛠️ Enclosure & Deployment
-- Use a waterproof box for electronics.
+- Use a waterproof box for electronics. A 3D-printable one is in [`Enclosure/`](Enclosure/README.md).
 - Protect sensors and cables from ducks and weather.
 - Place pump intake in pond at desired depth.
 
