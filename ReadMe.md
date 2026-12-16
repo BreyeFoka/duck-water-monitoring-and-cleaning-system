@@ -1,10 +1,10 @@
-# 🦆 Duck Pond Auto-Cleaning System with ESP32
+# Duck pond auto-Cleaning system with ESP32
 
 An automated system to monitor and clean a duck pond using sensors and an ESP32. Designed for small-scale duck farms, especially in regions where African duck species require regular access to clean water.
 
 ---
 
-## 📌 Project Goals
+## Project goals
 - Automatically detect dirty pond water using a turbidity sensor.
 - Trigger cleaning (drain and refill) automatically or manually.
 - Prevent over-draining or overflowing with water level sensors.
@@ -12,7 +12,7 @@ An automated system to monitor and clean a duck pond using sensors and an ESP32.
 
 ---
 
-## 🧩 Components Used
+## Components used
 
 | Component              | Purpose                                    |
 |------------------------|--------------------------------------------|
@@ -23,13 +23,13 @@ An automated system to monitor and clean a duck pond using sensors and an ESP32.
 | Submersible Water Pump | Drain and refill pond                      |
 | Manual Button          | Manually trigger cleaning                  |
 | Power Supply           | Power for ESP32 and pump                   |
-| (Optional) Solenoid Valve | Control clean water input              |
-| (Optional) LED/Buzzer  | Indicate system status                     |
-| (Optional) Smartphone App | Remote monitoring and control         |
+| (optional) Solenoid Valve | Control clean water input              |
+| (optional) LED/Buzzer  | Indicate system status                     |
+| (optional) Smartphone App | Remote monitoring and control         |
 
 ---
 
-## 🖼️ System Diagram
+## System diagram
 
   [ Smartphone / Web UI ]
                       |
@@ -53,14 +53,14 @@ An automated system to monitor and clean a duck pond using sensors and an ESP32.
           [ Artificial Duck Pond ]
                   (with Ducks)
 
-## 🧠 Software Logic
+## Software logic
 
 ### Conditions:
-- If **turbidity > threshold**, clean pond.
-- If **manual button** is pressed, clean pond.
-- If **water level** is too low/high, stop pump.
+- If turbidity > threshold, clean pond.
+- If manual button is pressed, clean pond.
+- If water level is too low/high, stop pump.
 
-### Cleaning Steps:
+### Cleaning steps:
 1. Drain dirty water.
 2. Wait for a few seconds.
 3. Refill pond with clean water.
@@ -68,10 +68,10 @@ An automated system to monitor and clean a duck pond using sensors and an ESP32.
 
 ---
 
-## 📱 Remote Control (Optional)
+## Remote control (optional)
 You can control the system remotely using:
-- **A Web Interface** hosted on the ESP32.
-- **Blynk App** or **Telegram Bot** for mobile access.
+- A Web Interface hosted on the ESP32.
+- Blynk App or Telegram Bot for mobile access.
 
 Functions available remotely:
 - Trigger cleaning.
@@ -80,7 +80,7 @@ Functions available remotely:
 
 ---
 
-## 🗂️ Code and Docs
+## Code and docs
 
 | File | What it does |
 | --- | --- |
@@ -93,13 +93,13 @@ Functions available remotely:
 
 Wiring, pin assignments and power: [`Docs/WIRING_GUIDE.md`](Docs/WIRING_GUIDE.md). Libraries: [`Docs/LIBRARIES.md`](Docs/LIBRARIES.md). Design and API details: [`Docs/TECHNICAL_DOCS.md`](Docs/TECHNICAL_DOCS.md).
 
-**Build:** install the ESP32 board package and ArduinoJson, set your Wi-Fi in `config.h`, then upload `duck_pond_controller.ino`.
+Build: install the ESP32 board package and ArduinoJson, set your Wi-Fi in `config.h`, then upload `duck_pond_controller.ino`.
 
-**Pins:** turbidity on GPIO36, float switches on GPIO25 and GPIO26, button on GPIO27, relays on GPIO16 and GPIO17, LED on GPIO18, buzzer on GPIO19. These avoid the ESP32's flash, serial and boot pins.
+Pins: turbidity on GPIO36, float switches on GPIO25 and GPIO26, button on GPIO27, relays on GPIO16 and GPIO17, LED on GPIO18, buzzer on GPIO19. These avoid the ESP32's flash, serial and boot pins.
 
 ---
 
-## 🧪 Calibration and Testing
+## Calibration and testing
 - Test turbidity readings with clean vs dirty water.
 - Set a threshold value (e.g., 800 ADC).
 - Check refill time based on pump flow rate.
@@ -107,23 +107,23 @@ Wiring, pin assignments and power: [`Docs/WIRING_GUIDE.md`](Docs/WIRING_GUIDE.md
 
 ---
 
-## 🛠️ Enclosure & Deployment
+## Enclosure & deployment
 - Use a waterproof box for electronics.
 - Protect sensors and cables from ducks and weather.
 - Place pump intake in pond at desired depth.
 
 ---
 
-## ✅ Final Checklist
+## Final checklist
 - [ ] ESP32 is powered and responsive
 - [ ] Sensors calibrated and stable
 - [ ] Relay and pump working properly
 - [ ] Manual and remote control functioning
-- [ ] Ducks are happy and healthy 🦆
+- [ ] Ducks are happy and healthy 
 
 ---
 
-## 📸 Future Improvements
+## Future improvements
 - Add solar power with battery for off-grid use
 - Add camera for live monitoring
 - Log turbidity data over time to SD card or cloud
@@ -131,6 +131,6 @@ Wiring, pin assignments and power: [`Docs/WIRING_GUIDE.md`](Docs/WIRING_GUIDE.md
 
 ---
 
-## 🧑‍🔧 Made with ❤️ by Breye Foka & Family
+## Made with  by breye foka & family
 
-If you like this project or have improvements to suggest, feel free to fork, improve, and share it. Let’s keep our ducks clean and healthy!
+If you like this project or have improvements to suggest, feel free to fork, improve, and share it. Let's keep our ducks clean and healthy!
