@@ -108,7 +108,7 @@ Pins: turbidity on GPIO36, float switches on GPIO25 and GPIO26, button on GPIO27
 ---
 
 ## Enclosure & deployment
-- Use a waterproof box for electronics.
+- Use a waterproof box for electronics. A 3D-printable one is in [`Enclosure/`](Enclosure/README.md).
 - Protect sensors and cables from ducks and weather.
 - Place pump intake in pond at desired depth.
 
